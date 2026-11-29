@@ -15,8 +15,8 @@ what was asked for.
 | `src/app/settings.py`           | `Settings` (host, port, reload) read from `APP_`-prefixed env vars              |
 | `src/app/__init__.py`           | Re-exports `app` and `run` for `uvicorn app:app`                                |
 | `tests/test_app.py`             | HTTP and GraphQL integration tests via `TestClient`                             |
-| `.github/workflows/tests.yml`   | CI: ruff check, ruff format --check, mypy, pytest                               |
-| `pyproject.toml`                | Dependencies; ruff, mypy, and pytest configuration                              |
+| `.github/workflows/tests.yml`   | CI: ruff check, ruff format --check, ty, pytest                               |
+| `pyproject.toml`                | Dependencies; ruff, ty, and pytest configuration                              |
 
 ## Which policy applies
 
